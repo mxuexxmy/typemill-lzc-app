@@ -1,0 +1,42 @@
+{
+  "name": "Typemill",
+  "package": "xyz.mxue.typemill",
+  "description": "Typemill 是一个基于 Markdown 的平面文件 CMS，专为文档、手册和手册等信息网站而设计。",
+  "homepage": "https://github.com/typemill/typemill",
+  "author": "typemill",
+  "app_features": [],
+  "subdomain": "typemill",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "typemill_8080_80": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_typemill_typemill": {
+    "originalImage": "typemill/typemill",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/typemill/typemill:450a54d2cc127d93",
+    "timestamp": "2025-03-08T11:54:43.276Z"
+  },
+  "typemill_volume_/var/www/html/settings/_action": "emptyDir",
+  "typemill_volume_/var/www/html/settings/_location": "app_data",
+  "typemill_volume_/var/www/html/media/_action": "emptyDir",
+  "typemill_volume_/var/www/html/media/_location": "app_data",
+  "typemill_volume_/var/www/html/data/_action": "emptyDir",
+  "typemill_volume_/var/www/html/data/_location": "app_data",
+  "typemill_volume_/var/www/html/cache/_action": "emptyDir",
+  "typemill_volume_/var/www/html/cache/_location": "app_data",
+  "typemill_volume_/var/www/html/plugins/_action": "emptyDir",
+  "typemill_volume_/var/www/html/plugins/_location": "app_data",
+  "typemill_volume_/var/www/html/content/_action": "emptyDir",
+  "typemill_volume_/var/www/html/content/_location": "app_data",
+  "typemill_volume_/var/www/html/themes/_action": "emptyDir",
+  "typemill_volume_/var/www/html/themes/_location": "app_data"
+}

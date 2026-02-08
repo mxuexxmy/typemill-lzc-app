@@ -1,0 +1,27 @@
+lzc-sdk-version: "0.1"
+name: Typemill
+package: xyz.mxue.typemill
+version: 0.0.1
+description: Typemill 是一个基于 Markdown 的平面文件 CMS，专为文档、手册和手册等信息网站而设计。
+homepage: https://github.com/typemill/typemill
+author: typemill
+application:
+  subdomain: typemill
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://typemill.xyz.mxue.typemill.lzcapp:80/
+services:
+  typemill:
+    image: registry.lazycat.cloud/mxuexxmy/typemill/typemill:450a54d2cc127d93
+    binds:
+      - /lzcapp/var/settings:/var/www/html/settings/
+      - /lzcapp/var/media:/var/www/html/media/
+      - /lzcapp/var/data:/var/www/html/data/
+      - /lzcapp/var/cache:/var/www/html/cache/
+      - /lzcapp/var/plugins:/var/www/html/plugins/
+      - /lzcapp/var/content:/var/www/html/content/
+      - /lzcapp/var/themes:/var/www/html/themes/
